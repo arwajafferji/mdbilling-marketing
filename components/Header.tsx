@@ -68,7 +68,7 @@ export default function Header() {
             width={767}
             height={230}
             priority
-            className="h-10 w-auto md:h-16"
+            className="h-12 w-auto sm:h-14 md:h-16"
           />
         </Link>
 

@@ -18,7 +18,9 @@ import {
   UserCog,
   Droplets,
   Quote,
+  CalendarDays,
 } from "lucide-react";
+import { BOOKING_URL } from "@/lib/site";
 import TestimonialCarousel from "@/components/TestimonialCarousel";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -443,6 +445,22 @@ export default function Home() {
               one business day.
             </p>
             <dl className="mt-8 space-y-4 text-navy-800">
+              <div>
+                <dt className="text-sm font-semibold uppercase tracking-wide text-navy-500">
+                  Book a call
+                </dt>
+                <dd className="mt-1 text-lg">
+                  <a
+                    href={BOOKING_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 font-semibold text-crimson hover:underline"
+                  >
+                    <CalendarDays className="h-4 w-4" aria-hidden />
+                    Pick a 30-minute slot
+                  </a>
+                </dd>
+              </div>
               <div>
                 <dt className="text-sm font-semibold uppercase tracking-wide text-navy-500">
                   Phone

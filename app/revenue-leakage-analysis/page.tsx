@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CheckCircle2 } from "lucide-react";
+import { CalendarDays, CheckCircle2 } from "lucide-react";
+
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { BOOKING_LABEL, BOOKING_URL } from "@/lib/site";
 import SpecialtyField from "./SpecialtyField";
 import EmrField from "./EmrField";
 
@@ -75,6 +77,15 @@ export default function RevenueLeakagePage() {
                 </a>
                 .
               </p>
+              <a
+                href={BOOKING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary mt-4 w-full justify-center"
+              >
+                <CalendarDays className="mr-2 h-4 w-4" aria-hidden />
+                {BOOKING_LABEL}
+              </a>
             </div>
           </aside>
 

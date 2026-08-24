@@ -1,9 +1,15 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronDown, Menu, Phone, X } from "lucide-react";
+import { CalendarDays, ChevronDown, Menu, Phone, X } from "lucide-react";
 
 import { services } from "@/data/services";
 import { specialties } from "@/data/specialties";
+import {
+  BOOKING_LABEL,
+  BOOKING_URL,
+  PHONE_DISPLAY,
+  PHONE_HREF,
+} from "@/lib/site";
 
 /**
  * Site header.
@@ -20,9 +26,6 @@ import { specialties } from "@/data/specialties";
  * the highest-converting action a visitor can take, and most visitors are
  * on a phone already.
  */
-
-const PHONE_DISPLAY = "(832) 660-6657";
-const PHONE_HREF = "tel:+18326606657";
 
 type NavLeaf = { label: string; href: string };
 type NavNode = NavLeaf | { label: string; href: string; children: NavLeaf[] };
@@ -203,6 +206,15 @@ export default function Header() {
                 >
                   <Phone className="h-5 w-5" aria-hidden />
                   {PHONE_DISPLAY}
+                </a>
+                <a
+                  href={BOOKING_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 flex items-center justify-center gap-2 rounded-lg border border-navy-200 px-3 py-3 text-base font-semibold text-navy-800"
+                >
+                  <CalendarDays className="h-5 w-5" aria-hidden />
+                  {BOOKING_LABEL}
                 </a>
               </nav>
             </div>

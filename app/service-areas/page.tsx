@@ -194,10 +194,10 @@ export default function ServiceAreasPage() {
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <a
-                  href="tel:+18326606657"
+                  href="tel:+18323031560"
                   className="group inline-flex items-center gap-2 rounded-lg bg-crimson px-6 py-3 text-sm font-semibold text-white transition hover:bg-crimson-hover"
                 >
-                  Call (832) 660-6657
+                  Call (832) 303-1560
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </a>
                 <Link

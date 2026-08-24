@@ -183,10 +183,10 @@ export default async function ServicePage({
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </Link>
                 <a
-                  href="tel:+18326606657"
+                  href="tel:+18323031560"
                   className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
                 >
-                  Call (832) 660-6657
+                  Call (832) 303-1560
                 </a>
               </div>
             </div>
@@ -367,10 +367,10 @@ export default async function ServicePage({
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </Link>
                 <a
-                  href="tel:+18326606657"
+                  href="tel:+18323031560"
                   className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
                 >
-                  (832) 660-6657
+                  (832) 303-1560
                 </a>
               </div>
             </div>

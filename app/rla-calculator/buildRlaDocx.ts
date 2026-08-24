@@ -350,7 +350,7 @@ export async function buildRlaDocx(input: RlaReportInputs): Promise<Blob> {
               profileRow("Prepared for", practiceDisplay),
               profileRow("Specialty", specialty),
               profileRow("Date", prettyDate(deliveryDate)),
-              profileRow("Prepared by", "MD Billing Experts · (832) 660-6657"),
+              profileRow("Prepared by", "MD Billing Experts · (832) 303-1560"),
             ],
           }),
 
@@ -744,7 +744,7 @@ export async function buildRlaDocx(input: RlaReportInputs): Promise<Blob> {
           ]),
           PMixed([
             { text: "Prefer to call: ", bold: true },
-            { text: "(832) 660-6657" },
+            { text: "(832) 303-1560" },
           ]),
           P(
             "No pressure and no obligation. The call is free; if we're not a fit, we'll say so.",

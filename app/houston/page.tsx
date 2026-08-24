@@ -72,7 +72,7 @@ const hospitals = [
 const houstonFaq = [
   {
     q: "Where is MD Billing Experts located in Houston?",
-    a: "We're headquartered in Cypress, TX — part of the Greater Houston metro in northwest Harris County — and we serve independent physician practices across all of Houston and Texas. Because we're a service-area business (not a walk-in office), our exact address isn't published; call (832) 660-6657 or use our contact form to reach us.",
+    a: "We're headquartered in Cypress, TX — part of the Greater Houston metro in northwest Harris County — and we serve independent physician practices across all of Houston and Texas. Because we're a service-area business (not a walk-in office), our exact address isn't published; call (832) 303-1560 or use our contact form to reach us.",
   },
   {
     q: "Do you only serve practices in Houston proper?",
@@ -112,7 +112,7 @@ const houstonJsonLd = {
   "@type": ["MedicalBusiness", "LocalBusiness", "ProfessionalService"],
   name: "MD Billing Experts — Houston, TX",
   url: `${SITE_URL}/houston`,
-  telephone: "+1-832-660-6657",
+  telephone: "+1-832-303-1560",
   email: "contact@mdbillinghouston.com",
   image: `${SITE_URL}/logo.png`,
   logo: `${SITE_URL}/logo.png`,
@@ -238,10 +238,10 @@ export default function HoustonPage() {
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </Link>
                 <a
-                  href="tel:+18326606657"
+                  href="tel:+18323031560"
                   className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
                 >
-                  Call (832) 660-6657
+                  Call (832) 303-1560
                 </a>
               </div>
             </div>
@@ -598,8 +598,8 @@ export default function HoustonPage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <Phone className="mt-0.5 h-4 w-4 shrink-0 text-crimson" />
-                  <a href="tel:+18326606657" className="hover:text-navy-900">
-                    (832) 660-6657
+                  <a href="tel:+18323031560" className="hover:text-navy-900">
+                    (832) 303-1560
                   </a>
                 </li>
                 <li className="flex items-start gap-3">

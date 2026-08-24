@@ -65,7 +65,7 @@ export default async function ServiceAreaPage({
     "@type": ["MedicalBusiness", "LocalBusiness"],
     name: `MD Billing Experts — ${area.city}, ${area.state}`,
     url: `${SITE_URL}/service-areas/${area.slug}`,
-    telephone: "+1-832-660-6657",
+    telephone: "+1-832-303-1560",
     email: "contact@mdbillinghouston.com",
     image: `${SITE_URL}/logo.png`,
     priceRange: "$$",
@@ -177,10 +177,10 @@ export default async function ServiceAreaPage({
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </Link>
                 <a
-                  href="tel:+18326606657"
+                  href="tel:+18323031560"
                   className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
                 >
-                  Call (832) 660-6657
+                  Call (832) 303-1560
                 </a>
               </div>
             </div>
@@ -313,10 +313,10 @@ export default async function ServiceAreaPage({
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </Link>
                 <a
-                  href="tel:+18326606657"
+                  href="tel:+18323031560"
                   className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
                 >
-                  (832) 660-6657
+                  (832) 303-1560
                 </a>
               </div>
             </div>

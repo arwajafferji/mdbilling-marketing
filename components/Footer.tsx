@@ -64,8 +64,8 @@ export default function Footer() {
           <ul className="mt-4 space-y-3 text-sm">
             <li className="flex items-start gap-2">
               <Phone className="mt-0.5 h-4 w-4 shrink-0" />
-              <a href="tel:+18326606657" className="hover:text-white">
-                (832) 660-6657
+              <a href="tel:+18323031560" className="hover:text-white">
+                (832) 303-1560
               </a>
             </li>
             <li className="flex items-start gap-2">

@@ -41,7 +41,7 @@ export default function EmrLogoBar() {
         </div>
         <p className="mt-7 text-center text-xs text-navy-500">
           Don&apos;t see yours? We&apos;ve worked with 30+ systems —{" "}
-          <a href="tel:+18326606657" className="font-semibold text-crimson">
+          <a href="tel:+18323031560" className="font-semibold text-crimson">
             ask us about yours
           </a>
           .

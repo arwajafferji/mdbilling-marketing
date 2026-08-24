@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 const SITE_URL = "https://www.mdbillinghouston.com";
-const PHONE = "+1-832-660-6657";
+const PHONE = "+1-832-303-1560";
 const EMAIL = "contact@mdbillinghouston.com";
 
 export const metadata: Metadata = {

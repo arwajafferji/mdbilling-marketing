@@ -63,10 +63,10 @@ export default function RevenueLeakagePage() {
               <p className="mt-2 text-navy-800">
                 Call us directly at{" "}
                 <a
-                  href="tel:+18326606657"
+                  href="tel:+18323031560"
                   className="font-semibold text-crimson"
                 >
-                  (832) 660-6657
+                  (832) 303-1560
                 </a>{" "}
                 or email{" "}
                 <a

@@ -466,8 +466,8 @@ export default function Home() {
                   Phone
                 </dt>
                 <dd className="mt-1 text-lg">
-                  <a href="tel:+18326606657" className="hover:text-crimson">
-                    (832) 660-6657
+                  <a href="tel:+18323031560" className="hover:text-crimson">
+                    (832) 303-1560
                   </a>
                 </dd>
               </div>

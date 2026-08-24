@@ -9,7 +9,7 @@ import EmrField from "./EmrField";
 export const metadata: Metadata = {
   title: "Free Revenue Leakage Analysis",
   description:
-    "Tell us about your practice and we'll return a one-page report within three business days showing three specific revenue leaks — and what they're costing you.",
+    "Tell us about your practice and we'll return a one-page report showing three specific revenue leaks — and what each one is costing you.",
 };
 
 const promises = [
@@ -81,6 +81,7 @@ export default function RevenueLeakagePage() {
           {/* RIGHT: form */}
           <div className="lg:col-span-3">
             <form
+              name="revenue-leakage-analysis"
               action={process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT}
               method="POST"
               className="rounded-2xl border border-navy-100 bg-white p-8 shadow-sm"

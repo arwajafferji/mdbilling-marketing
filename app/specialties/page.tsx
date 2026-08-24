@@ -7,9 +7,9 @@ import Footer from "@/components/Footer";
 import { specialties } from "@/data/specialties";
 
 export const metadata: Metadata = {
-  title: "Specialties",
+  title: "Specialty Medical Billing in Houston, TX",
   description:
-    "Specialty-specific medical billing for Texas independent practices: internal medicine, pediatrics, cardiology, hospitalist, rehab, senior living, pulmonary, geriatrics, nephrology.",
+    "Specialty medical billing for Texas practices: internal medicine, pediatrics, cardiology, hospitalist, rehab, pulmonary, geriatrics and nephrology.",
   alternates: { canonical: "/specialties" },
 };
 
@@ -21,13 +21,13 @@ const breadcrumbJsonLd = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://mdbillinghouston.com",
+      item: "https://www.mdbillinghouston.com",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Specialties",
-      item: "https://mdbillinghouston.com/specialties",
+      item: "https://www.mdbillinghouston.com/specialties",
     },
   ],
 };
@@ -40,7 +40,7 @@ const itemListJsonLd = {
   itemListElement: specialties.map((s, i) => ({
     "@type": "ListItem",
     position: i + 1,
-    url: `https://mdbillinghouston.com/specialties/${s.slug}`,
+    url: `https://www.mdbillinghouston.com/specialties/${s.slug}`,
     name: `${s.name} Medical Billing`,
   })),
 };

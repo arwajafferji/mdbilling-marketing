@@ -31,18 +31,18 @@ export async function generateMetadata({
   if (!specialty) return {};
 
   return {
-    title: `${specialty.name} Billing`,
+    title: `${specialty.name} Billing in Houston, TX`,
     description: specialty.metaDescription,
     alternates: { canonical: `/specialties/${specialty.slug}` },
     openGraph: {
       title: `${specialty.name} Billing | MD Billing Experts`,
       description: specialty.metaDescription,
-      url: `https://mdbillinghouston.com/specialties/${specialty.slug}`,
+      url: `https://www.mdbillinghouston.com/specialties/${specialty.slug}`,
     },
   };
 }
 
-const SITE_URL = "https://mdbillinghouston.com";
+const SITE_URL = "https://www.mdbillinghouston.com";
 
 export default async function SpecialtyPage({
   params,

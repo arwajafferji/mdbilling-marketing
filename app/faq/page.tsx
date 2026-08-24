@@ -6,9 +6,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "FAQ",
+  title: "Medical Billing FAQ for Texas Practices",
   description:
-    "Common questions about switching medical billing companies, our process, contracts, technology, security, and pricing model. Honest answers from MD Billing Experts.",
+    "Common questions about switching medical billing companies — our process, contracts, technology, security and pricing. Honest answers.",
   alternates: { canonical: "/faq" },
 };
 
@@ -149,13 +149,13 @@ export default function FaqPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://mdbillinghouston.com",
+        item: "https://www.mdbillinghouston.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "FAQ",
-        item: "https://mdbillinghouston.com/faq",
+        item: "https://www.mdbillinghouston.com/faq",
       },
     ],
   };

@@ -19,7 +19,7 @@ import {
  * generateStaticParams.
  */
 
-const SITE_URL = "https://mdbillinghouston.com";
+const SITE_URL = "https://www.mdbillinghouston.com";
 
 type Params = { slug: string };
 

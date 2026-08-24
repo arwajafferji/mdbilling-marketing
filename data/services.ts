@@ -16,6 +16,12 @@ export interface ServicePage {
     | "ShieldCheck"
     | "CalendarCheck";
   title: string;
+  /**
+   * Optional shorter title for the <title> tag. Set this when `title` plus
+   * the " in Houston, TX | MD Billing Experts" suffix would push past ~60
+   * characters and get truncated in search results.
+   */
+  metaTitle?: string;
   tagline: string;
   metaDescription: string;
   whyItMatters: string;
@@ -128,6 +134,7 @@ export const services: ServicePage[] = [
     slug: "credentialing",
     iconName: "ClipboardCheck",
     title: "Credentialing & Enrollment",
+    metaTitle: "Provider Credentialing",
     tagline:
       "Payer enrollment, re-credentialing, CAQH maintenance, and Medicare/Medicaid applications — without the 90-day cash-flow black hole.",
     metaDescription:
@@ -268,6 +275,7 @@ export const services: ServicePage[] = [
     slug: "patient-billing",
     iconName: "CalendarCheck",
     title: "Patient Billing & Statements",
+    metaTitle: "Patient Billing",
     tagline:
       "Patient statements, collections, and courteous support that protects your patient relationships while collecting what's owed.",
     metaDescription:

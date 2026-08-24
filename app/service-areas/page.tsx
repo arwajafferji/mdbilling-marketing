@@ -17,7 +17,7 @@ import { serviceAreas } from "@/data/serviceAreas";
 export const metadata: Metadata = {
   title: "Service Areas | Texas Cities We Serve",
   description:
-    "MD Billing Experts provides medical billing and revenue cycle management to physician practices across the Houston metro — Sugar Land, Katy, The Woodlands, Pearland, Cypress, Spring, and beyond.",
+    "Medical billing and revenue cycle management for practices across the Houston metro — Sugar Land, Katy, The Woodlands, Pearland, Cypress and Spring.",
   alternates: { canonical: "/service-areas" },
 };
 
@@ -29,13 +29,13 @@ const breadcrumbJsonLd = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://mdbillinghouston.com",
+      item: "https://www.mdbillinghouston.com",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Service Areas",
-      item: "https://mdbillinghouston.com/service-areas",
+      item: "https://www.mdbillinghouston.com/service-areas",
     },
   ],
 };

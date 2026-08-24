@@ -3,7 +3,7 @@ import { services } from "@/data/services";
 import { specialties } from "@/data/specialties";
 import { serviceAreas } from "@/data/serviceAreas";
 
-const BASE_URL = "https://mdbillinghouston.com";
+const BASE_URL = "https://www.mdbillinghouston.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();

@@ -18,7 +18,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Our Process",
+  title: "Our Onboarding Process for New Practices",
   description:
     "How we onboard a Texas medical practice in 90 days — discovery, parallel run, full handoff, and ongoing optimization. No surprise gaps in your cash flow.",
   alternates: { canonical: "/process" },
@@ -138,13 +138,13 @@ const breadcrumbJsonLd = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://mdbillinghouston.com",
+      item: "https://www.mdbillinghouston.com",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Our Process",
-      item: "https://mdbillinghouston.com/process",
+      item: "https://www.mdbillinghouston.com/process",
     },
   ],
 };

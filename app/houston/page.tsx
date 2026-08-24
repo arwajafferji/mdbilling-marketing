@@ -22,13 +22,12 @@ import Footer from "@/components/Footer";
  * the values here identical to GBP and citation directories.
  */
 
-const SITE_URL = "https://mdbillinghouston.com";
+const SITE_URL = "https://www.mdbillinghouston.com";
 
 export const metadata: Metadata = {
-  title:
-    "Medical Billing Services in Houston, TX | Local Texas RCM Company",
+  title: "Medical Billing Services in Houston, TX",
   description:
-    "Houston-based medical billing and revenue cycle management for independent physician practices. 20+ years serving Texas, 95% first-pass acceptance, certified coders. Free Revenue Leakage Analysis.",
+    "Houston-based medical billing and RCM for independent physician practices. 20+ years in Texas, 95% first-pass acceptance, AAPC-certified coders.",
   alternates: { canonical: "/houston" },
   openGraph: {
     title:
@@ -73,7 +72,7 @@ const hospitals = [
 const houstonFaq = [
   {
     q: "Where is MD Billing Experts located in Houston?",
-    a: "We're a Houston, Texas–headquartered medical billing company serving independent physician practices across the Greater Houston metro and statewide. For our exact address and Google Business Profile, see the contact section below or call (832) 660-6657.",
+    a: "We're headquartered in Cypress, TX — part of the Greater Houston metro in northwest Harris County — and we serve independent physician practices across all of Houston and Texas. Because we're a service-area business (not a walk-in office), our exact address isn't published; call (832) 660-6657 or use our contact form to reach us.",
   },
   {
     q: "Do you only serve practices in Houston proper?",
@@ -85,7 +84,7 @@ const houstonFaq = [
   },
   {
     q: "How long has your company been in Houston?",
-    a: "20+ years. Our clients are Texas practices, our staff is Texas-based, and our owner has been running the company from Houston since the start. We're not a national billing company with a Houston office — we're a Houston billing company.",
+    a: "20+ years. Our clients are Texas practices, our staff is Texas-based, and we've been operating from the Greater Houston area (Cypress, TX) since the start. We're not a national billing company with a Houston office — we're a Greater Houston billing company.",
   },
   {
     q: "Are you HIPAA-compliant and Medicare-certified?",

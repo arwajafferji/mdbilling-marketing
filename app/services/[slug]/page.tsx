@@ -50,18 +50,18 @@ export async function generateMetadata({
   if (!service) return {};
 
   return {
-    title: service.title,
+    title: `${service.metaTitle ?? service.title} in Houston, TX`,
     description: service.metaDescription,
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
       title: `${service.title} | MD Billing Experts`,
       description: service.metaDescription,
-      url: `https://mdbillinghouston.com/services/${service.slug}`,
+      url: `https://www.mdbillinghouston.com/services/${service.slug}`,
     },
   };
 }
 
-const SITE_URL = "https://mdbillinghouston.com";
+const SITE_URL = "https://www.mdbillinghouston.com";
 
 export default async function ServicePage({
   params,

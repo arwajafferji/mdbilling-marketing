@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+
+import Analytics from "@/components/Analytics";
 import "./globals.css";
 
 const inter = Inter({
@@ -8,7 +10,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const SITE_URL = "https://mdbillinghouston.com";
+const SITE_URL = "https://www.mdbillinghouston.com";
 const PHONE = "+1-832-660-6657";
 const EMAIL = "contact@mdbillinghouston.com";
 
@@ -19,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | MD Billing Experts",
   },
   description:
-    "Houston-based medical billing and revenue cycle management for independent practices. 95% first-pass acceptance, 24–48 hour claim turnaround, 20+ years of experience. Free Revenue Leakage Analysis.",
+    "Houston medical billing and RCM for independent practices. 95% first-pass acceptance, 24–48 hour claim turnaround, 20+ years. Free Revenue Leakage Analysis.",
   keywords: [
     "medical billing Houston",
     "medical billing services Texas",
@@ -61,6 +63,9 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
+  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION }
+    : undefined,
   authors: [{ name: "MD Billing Experts" }],
   creator: "MD Billing Experts",
   publisher: "MD Billing Experts",
@@ -347,7 +352,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

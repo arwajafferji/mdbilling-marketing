@@ -24,9 +24,9 @@ const ICONS = {
 } as const;
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Medical Billing Services in Houston, TX",
   description:
-    "End-to-end medical billing services for independent Texas practices: revenue cycle management, coding, credentialing, AR & denial management, eligibility verification, and patient billing.",
+    "End-to-end medical billing for independent Texas practices: revenue cycle management, coding, credentialing, AR and denial management, and more.",
   alternates: { canonical: "/services" },
 };
 
@@ -38,13 +38,13 @@ const breadcrumbJsonLd = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://mdbillinghouston.com",
+      item: "https://www.mdbillinghouston.com",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Services",
-      item: "https://mdbillinghouston.com/services",
+      item: "https://www.mdbillinghouston.com/services",
     },
   ],
 };
@@ -55,7 +55,7 @@ const itemListJsonLd = {
   itemListElement: services.map((s, i) => ({
     "@type": "ListItem",
     position: i + 1,
-    url: `https://mdbillinghouston.com/services/${s.slug}`,
+    url: `https://www.mdbillinghouston.com/services/${s.slug}`,
     name: s.title,
   })),
 };

@@ -17,6 +17,7 @@ import {
   Wind,
   UserCog,
   Droplets,
+  Quote,
 } from "lucide-react";
 import TestimonialCarousel from "@/components/TestimonialCarousel";
 import Header from "@/components/Header";
@@ -38,6 +39,15 @@ const stats: Stat[] = [
     label: "Claim submission turnaround",
   },
   { value: "20%", label: "Average increase in collections" },
+  {
+    value: (
+      <span className="whitespace-nowrap">
+        18
+        <span className="ml-1 text-xl font-medium opacity-80">yrs</span>
+      </span>
+    ),
+    label: "Longest client relationship",
+  },
   { value: "25+", label: "Practices served" },
   { value: "20+", label: "Years of experience" },
 ];
@@ -181,9 +191,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* SOCIAL PROOF — placed directly under the hero because tenure is the
+          single most persuasive thing on this page, and the full testimonial
+          carousel sits ~9 screens down on mobile. */}
+      <section className="border-b border-navy-100 bg-white">
+        <div className="container-xl py-8">
+          <figure className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center md:flex-row md:text-left">
+            <Quote className="h-8 w-8 shrink-0 text-crimson" aria-hidden />
+            <div>
+              <blockquote className="text-lg leading-snug text-navy-800">
+                &ldquo;MD Billing has handled my billing since the day I opened
+                my practice — going on 18 years now. I&rsquo;ve genuinely never
+                had to worry about the money side of my practice.&rdquo;
+              </blockquote>
+              <figcaption className="mt-2 text-sm text-navy-500">
+                <span className="font-semibold text-navy-700">
+                  Dr. Rajesh Rethnam
+                </span>{" "}
+                · Pulmonary, Obesity &amp; Sleep Medicine · Houston, TX
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+      </section>
+
       {/* STATS STRIP */}
       <section className="border-b border-navy-100 bg-navy-50">
-        <div className="container-xl grid grid-cols-2 gap-6 py-10 md:grid-cols-5">
+        <div className="container-xl grid grid-cols-2 gap-6 py-10 md:grid-cols-3 lg:grid-cols-6">
           {stats.map((s) => (
             <div key={s.label} className="text-center">
               <div className="text-3xl font-semibold text-navy-800">
@@ -442,6 +476,7 @@ export default function Home() {
           </div>
 
           <form
+            name="homepage-contact"
             action={process.env.NEXT_PUBLIC_FORMSPREE_CONTACT_ENDPOINT}
             method="POST"
             className="rounded-xl border border-navy-100 bg-white p-6 shadow-sm"

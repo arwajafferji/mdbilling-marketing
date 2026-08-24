@@ -46,7 +46,7 @@ export const serviceAreas: ServiceArea[] = [
     population: "118,000+",
     relativeToHouston: "20 miles southwest of downtown Houston",
     metaDescription:
-      "Medical billing services for Sugar Land, TX practices. Houston-based, 20+ years of Texas experience, full revenue cycle management. Free Revenue Leakage Analysis.",
+      "Medical billing services for Sugar Land, TX practices. Houston-based, 20+ years of Texas experience, full revenue cycle management.",
     heroSubtitle:
       "Outsourced medical billing and RCM for independent Sugar Land practices.",
     whyLocal:

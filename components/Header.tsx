@@ -1,30 +1,41 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronDown, Phone } from "lucide-react";
+import { ChevronDown, Menu, Phone, X } from "lucide-react";
 
 import { services } from "@/data/services";
 import { specialties } from "@/data/specialties";
 
 /**
- * Top nav with hover-revealed dropdowns under sections that have sub-pages
- * (Services, Specialties). Pure CSS — uses Tailwind's group-hover and
- * group-focus-within so it works without a "use client" directive.
+ * Site header.
  *
- * Mobile nav is intentionally minimal for now — md:flex hides on small
- * screens. A proper mobile drawer is a future task.
+ * Desktop (md+): horizontal nav with hover-revealed dropdowns under the
+ * sections that have sub-pages (Services, Specialties). Pure CSS — uses
+ * Tailwind's group-hover / group-focus-within so no client directive is needed.
+ *
+ * Mobile (<md): a full-width disclosure panel driven by a native <details>
+ * element, which keeps this a server component — no client JS, no hydration
+ * cost. Every page in the sitemap is reachable from it.
+ *
+ * The phone number is deliberately rendered at every breakpoint: calling is
+ * the highest-converting action a visitor can take, and most visitors are
+ * on a phone already.
  */
 
+const PHONE_DISPLAY = "(832) 660-6657";
+const PHONE_HREF = "tel:+18326606657";
+
 type NavLeaf = { label: string; href: string };
-type NavNode =
-  | NavLeaf
-  | { label: string; href: string; children: NavLeaf[] };
+type NavNode = NavLeaf | { label: string; href: string; children: NavLeaf[] };
 
 const nav: NavNode[] = [
   { label: "Home", href: "/" },
   {
     label: "Services",
     href: "/services",
-    children: services.map((s) => ({ label: s.title, href: `/services/${s.slug}` })),
+    children: services.map((s) => ({
+      label: s.title,
+      href: `/services/${s.slug}`,
+    })),
   },
   {
     label: "Specialties",
@@ -42,18 +53,23 @@ const nav: NavNode[] = [
 export default function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-navy-100 bg-white/90 backdrop-blur">
-      <div className="container-xl flex h-28 items-center justify-between">
-        <Link href="/" aria-label="MD Billing Experts — Home" className="flex items-center">
+      <div className="container-xl flex h-20 items-center justify-between gap-3 md:h-28">
+        <Link
+          href="/"
+          aria-label="MD Billing Experts — Home"
+          className="flex shrink-0 items-center"
+        >
           <Image
             src="/logo.png"
             alt="MD Billing Experts"
             width={767}
             height={230}
             priority
-            style={{ height: 230, width: "auto" }}
+            className="h-10 w-auto md:h-16"
           />
         </Link>
 
+        {/* ---------- desktop nav ---------- */}
         <nav className="hidden items-center gap-7 md:flex">
           {nav.map((n) =>
             "children" in n ? (
@@ -102,17 +118,95 @@ export default function Header() {
           )}
         </nav>
 
-        <div className="flex items-center gap-3">
+        {/* ---------- right-hand actions ---------- */}
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          {/* Icon-only below sm so the number never crowds a narrow header,
+              but the tap target is always present. */}
           <a
-            href="tel:+18326606657"
-            className="hidden items-center gap-2 text-sm font-semibold text-navy-800 sm:flex"
+            href={PHONE_HREF}
+            aria-label={`Call MD Billing Experts at ${PHONE_DISPLAY}`}
+            className="flex items-center gap-2 rounded-lg p-2 text-sm font-semibold text-navy-800 transition hover:bg-navy-50 sm:px-3"
           >
-            <Phone className="h-4 w-4" />
-            (832) 660-6657
+            <Phone className="h-5 w-5 shrink-0" aria-hidden />
+            <span className="hidden sm:inline">{PHONE_DISPLAY}</span>
           </a>
-          <Link href="/revenue-leakage-analysis" className="btn-primary">
+
+          <Link
+            href="/revenue-leakage-analysis"
+            className="btn-primary hidden sm:inline-flex"
+          >
             Free Audit
           </Link>
+
+          {/* ---------- mobile disclosure ---------- */}
+          <details className="group md:hidden [&_summary::-webkit-details-marker]:hidden">
+            <summary
+              aria-label="Open menu"
+              className="flex cursor-pointer list-none items-center justify-center rounded-lg p-2 text-navy-800 transition hover:bg-navy-50"
+            >
+              <Menu className="h-6 w-6 group-open:hidden" aria-hidden />
+              <X className="hidden h-6 w-6 group-open:block" aria-hidden />
+            </summary>
+
+            <div className="absolute inset-x-0 top-full max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-navy-100 bg-white shadow-lg">
+              <nav className="container-xl flex flex-col gap-1 py-4">
+                {nav.map((n) =>
+                  "children" in n ? (
+                    <div key={n.href} className="py-1">
+                      <Link
+                        href={n.href}
+                        className="block rounded-lg px-3 py-2 text-base font-semibold text-navy-800 hover:bg-navy-50"
+                      >
+                        {n.label}
+                      </Link>
+                      <div className="mt-1 flex flex-col border-l border-navy-100 pl-3">
+                        {n.children.map((c) => (
+                          <Link
+                            key={c.href}
+                            href={c.href}
+                            className="rounded-lg px-3 py-2 text-sm text-navy-600 hover:bg-navy-50 hover:text-navy-900"
+                          >
+                            {c.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  ) : (
+                    <Link
+                      key={n.href}
+                      href={n.href}
+                      className="rounded-lg px-3 py-2 text-base font-semibold text-navy-800 hover:bg-navy-50"
+                    >
+                      {n.label}
+                    </Link>
+                  ),
+                )}
+
+                <div className="my-2 h-px bg-navy-100" />
+
+                <Link href="/houston" className="rounded-lg px-3 py-2 text-base font-semibold text-navy-800 hover:bg-navy-50">
+                  Houston
+                </Link>
+                <Link href="/service-areas" className="rounded-lg px-3 py-2 text-base font-semibold text-navy-800 hover:bg-navy-50">
+                  Service Areas
+                </Link>
+
+                <Link
+                  href="/revenue-leakage-analysis"
+                  className="btn-primary mt-3 justify-center"
+                >
+                  Get My Free Revenue Leakage Analysis
+                </Link>
+                <a
+                  href={PHONE_HREF}
+                  className="mt-2 flex items-center justify-center gap-2 rounded-lg border border-navy-200 px-3 py-3 text-base font-semibold text-navy-800"
+                >
+                  <Phone className="h-5 w-5" aria-hidden />
+                  {PHONE_DISPLAY}
+                </a>
+              </nav>
+            </div>
+          </details>
         </div>
       </div>
     </header>

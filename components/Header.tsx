@@ -63,12 +63,12 @@ export default function Header() {
           className="flex shrink-0 items-center"
         >
           <Image
-            src="/logo.png"
+            src="/logo-header.png"
             alt="MD Billing Experts"
-            width={767}
-            height={230}
+            width={480}
+            height={160}
             priority
-            className="h-12 w-auto sm:h-14 md:h-16"
+            className="h-10 w-auto sm:h-11 md:h-14"
           />
         </Link>
 

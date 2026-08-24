@@ -88,8 +88,8 @@ const jsonLd = {
       logo: {
         "@type": "ImageObject",
         url: `${SITE_URL}/logo.png`,
-        width: 767,
-        height: 230,
+        width: 500,
+        height: 500,
       },
       image: `${SITE_URL}/logo.png`,
       telephone: PHONE,

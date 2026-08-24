@@ -9,11 +9,11 @@ export default function Footer() {
         <div>
           <div className="inline-flex rounded-lg bg-white p-3">
             <Image
-              src="/logo.png"
+              src="/logo-header.png"
               alt="MD Billing Experts"
-              width={767}
-              height={230}
-              style={{ height: 230, width: "auto" }}
+              width={480}
+              height={160}
+              className="h-10 w-auto md:h-12"
             />
           </div>
           <p className="mt-4 text-sm text-navy-200">
